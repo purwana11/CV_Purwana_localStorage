@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="" id="metaDescription">
+  <title>CV — memuat…</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header class="hero card reveal">
+      <div class="profile-wrap">
+        <img id="profilePhoto" src="img/profil.jpg" alt="">
+      </div>
+      <div>
+        <h1 id="typingName" class="typing-name" data-text=""></h1>
+        <p id="tagline" class="tagline"></p>
+        <ul id="contactList" class="contact-list"></ul>
+      </div>
+      <button type="button" id="themeToggle" class="theme-toggle" aria-label="Ganti tema">Mode Gelap</button>
+    </header>
+
+    <nav class="site-nav card reveal" id="siteNav" aria-label="Navigasi halaman">
+      <ul class="nav-list" id="mainNav"></ul>
+    </nav>
+
+    <p id="cvLoadError" class="cv-load-error" role="alert" hidden></p>
+
+    <main id="cvMain" class="grid" aria-live="polite">
+      <p class="cv-loading">Memuat data dari <code>cvdata.json</code>…</p>
+    </main>
+
+    <footer>
+      <p id="footerLine"></p>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+{
+  "documentTitle": "Purwana Rijki Pirmansah — Curriculum Vitae",
+  "metaDescription": "Curriculum Vitae Purwana Rijki Pirmansah — Mahasiswa Teknik Informatika & pengembang web. Ringkasan profil, pengalaman, pendidikan, proyek, dan kontak.",
+  "person": {
+    "name": "Purwana Rijki Pirmansah",
+    "role": "Informatics Student | Web Developer Enthusiast",
+    "location": "Bandung, Jawa Barat",
+    "email": "purwanarizki0@gmail.com",
+    "phoneE164": "+6283817208714",
+    "phoneDisplay": "+62 838-1720-8714",
+    "website": "https://id.linkedin.com/in/purwana-rijki-795a8927a",
+    "address": "Bandung, Jawa Barat, Indonesia",
+    "profileImage": "img/profil.jpg",
+    "profileImageAlt": "Foto Profil Purwana Rijki Pirmansah"
+  },
+  "navItems": [
+    { "hash": "ringkasan", "label": "Ringkasan" },
+    { "hash": "pendidikan", "label": "Pendidikan" },
+    { "hash": "pengalaman", "label": "Pengalaman" },
+    { "hash": "portofolio", "label": "Proyek" },
+    { "hash": "keterampilan", "label": "Kemampuan" },
+    { "hash": "sertifikasi", "label": "Sertifikasi" },
+    { "hash": "kontak", "label": "Kontak" }
+  ],
+  "ringkasan": {
+    "heading": "Ringkasan profesional",
+    "text": "Mahasiswa S1 Teknik Informatika yang antusias pada pengembangan web dan perangkat lunak. Terbiasa mengerjakan proyek dengan HTML, CSS, JavaScript, PHP, Python (Flask), serta Java untuk aplikasi desktop. Berpengalaman magang administrasi dan tertarik membangun antarmuka yang rapi, terstruktur, dan mudah dipelihara."
+  },
+  "keterampilan": {
+    "heading": "Kemampuan",
+    "items": [
+      {
+        "judul": "Tools & Produktivitas",
+        "tags": ["Word", "Excel", "PowerPoint"]
+      },
+      {
+        "judul": "Programming",
+        "tags": ["HTML", "CSS", "JavaScript", "PHP", "C#", "Java", "Python"]
+      },
+      {
+        "judul": "Framework & Library",
+        "tags": ["Bootstrap", "Flask", "Swing", "Unity", "MySQL"]
+      }
+    ]
+  },
+  "pengalaman": {
+    "heading": "Pengalaman Kerja",
+    "items": [
+      {
+        "judul": "PKL — DISLITBANGAU",
+        "mulai": { "datetime": "2022-07", "label": "Juli 2022" },
+        "selesai": { "datetime": "2022-09", "label": "September 2022" },
+        "poin": [
+          "Membantu administrasi perkantoran dan pengarsipan dokumen.",
+          "Mengelola surat masuk dan surat keluar.",
+          "Melakukan penginputan data ke sistem internal."
+        ]
+      }
+    ]
+  },
+  "pendidikan": {
+    "heading": "Pendidikan",
+    "caption": "Riwayat pendidikan formal",
+    "rows": [
+      {
+        "jenjang": "S1",
+        "institusi": "Universitas Bale Bandung",
+        "program": "Teknik Informatika — IPK 3,67",
+        "periodeSegments": [
+          { "type": "time", "datetime": "2023", "label": "2023" },
+          { "type": "text", "value": " – Sekarang" }
+        ]
+      },
+      {
+        "jenjang": "SMK",
+        "institusi": "SMK Pasundan 1 Banjaran",
+        "program": "Teknik Komputer dan Jaringan",
+        "periodeSegments": [
+          { "type": "time", "datetime": "2021", "label": "2021" },
+          { "type": "text", "value": " – " },
+          { "type": "time", "datetime": "2023", "label": "2023" }
+        ]
+      }
+    ]
+  },
+  "portofolio": {
+    "heading": "Proyek",
+    "items": [
+      {
+        "judul": "Website Pemesanan Hotel",
+        "deskripsi": "Mengembangkan website pemesanan hotel dengan PHP, meliputi registrasi, login, pencarian kamar, pemesanan, dan panel admin."
+      },
+      {
+        "judul": "Website E-Commerce Keripik Singkong",
+        "deskripsi": "Membangun website e-commerce menggunakan Python Flask dengan fitur katalog produk, keranjang, dan checkout."
+      },
+      {
+        "judul": "Aplikasi Analisis Sentimen",
+        "deskripsi": "Membuat aplikasi analisis sentimen berbasis Flask dan LSTM untuk klasifikasi komentar menjadi positif, negatif, atau netral."
+      },
+      {
+        "judul": "Aplikasi Desktop Kasir Coffee Shop",
+        "deskripsi": "Mengembangkan aplikasi kasir berbasis Java untuk manajemen menu, pemrosesan pesanan, hitung total, dan cetak struk."
+      }
+    ]
+  },
+  "sertifikasi": {
+    "heading": "Pelatihan & Sertifikasi",
+    "items": [
+      { "nama": "VSGA Junior Web Developer — Digitalent Kominfo", "tahun": "", "datetime": "" },
+      { "nama": "Sertifikasi BNSP Junior Web Developer — Digitalent Kominfo", "tahun": "", "datetime": "" },
+      { "nama": "Dasar Kecerdasan Buatan (AI) — Dicoding", "tahun": "", "datetime": "" },
+      { "nama": "Belajar Dasar Pemrograman JavaScript, Java, dan Web — Dicoding", "tahun": "", "datetime": "" },
+      { "nama": "Dasar Cloud Computing & Generative AI (AWS) — Dicoding", "tahun": "", "datetime": "" },
+      { "nama": "Belajar Dasar-dasar DevOps — Dicoding", "tahun": "", "datetime": "" }
+    ]
+  },
+  "kontak": {
+    "heading": "Kontak",
+    "intro": "Untuk kolaborasi atau pertanyaan, silakan hubungi melalui email atau telepon di bawah."
+  },
+  "footer": {
+    "year": 2026,
+    "text": "Purwana Rijki Pirmansah. All rights reserved."
+  }
+}
